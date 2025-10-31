@@ -1,11 +1,37 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+ /*
+ This is where we can import other components to refer to later
+ */
+
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+
+<html>
+
+<head>
+ <link rel="stylesheet" href="/src/styles/styles.css">
+</head>
+
+<body>
+
+    <h1>Welcome to my website</h1>
+
+    <p id="blueparagraph">This paragraph is blue</p>
+    <p id="redparagraph">This paragraph is red</p>
+
+    <h2>This is a subheading</h2>
+    <ul>
+      <li>My favourite colour is green</li>
+      <li>My favourite movie is The Dark Knight</li>
+      <li>A website I visit often is <a href="https://www.theverge.com">The Verge</a></li>
+    </ul>
+
+    <h2>Here is a picture I found on the internet</h2>
+    <img src="/sunset.jpg" alt="Sunset" />
+
+</body>
+
+
+
+</html>
